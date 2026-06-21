@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+venv/
+.venv/
+
+# ML model binaries (large files)
+backend/*.pkl
+
+# API keys
+backend/api.env

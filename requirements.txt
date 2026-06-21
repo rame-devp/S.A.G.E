@@ -1,0 +1,22 @@
+# PC Buying Advisor — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework
+flask==3.1.1
+flask-cors==5.0.1
+
+# AI / LLM
+groq==0.15.0
+
+# Environment variables
+python-dotenv==1.1.0
+
+# Data processing
+pandas==2.2.3
+numpy==2.2.5
+
+# Machine learning
+scikit-learn==1.6.1
+
+# Semantic search (optional — falls back to keyword search if not installed)
+sentence-transformers==4.1.0
